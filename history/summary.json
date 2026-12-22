@@ -4,7 +4,7 @@
     "url": "https://pizza.numbrguessr.click",
     "icon": "https://icons.duckduckgo.com/ip3/pizza.numbrguessr.click.ico",
     "slug": "jwt-pizza",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
@@ -12,9 +12,11 @@
     "uptimeYear": "100.00%",
     "time": 133,
     "timeDay": 106,
-    "timeWeek": 111,
+    "timeWeek": 103,
     "timeMonth": 136,
     "timeYear": 133,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-22": 0
+    }
   }
 ]
